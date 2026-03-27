@@ -14,3 +14,11 @@ This project demonstrates immersive learning and spatial interaction design. It 
 * Unity (3D Core)
 * C#
 * Raycasting Interaction System
+## Demo
+Video: [Coming Soon..!]<br>
+Screenshots: [Coming Soon...!]
+
+## Author
+Dr. Ayaz Muhammad Hanif  
+PhD (Design) | Assistant Professor  
+Researcher in XR, HCI, and Educational Technology
